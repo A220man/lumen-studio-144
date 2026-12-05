@@ -1,2 +1,8 @@
-# lumen-studio-144
-Ryan Vo | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+# lumen-studio-144 — Ryan Vo
+
+Current version: `1.0.0`.
+
+> Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
+
+
+Maintainer: Ryan Vo <ryandtvo@gmail.com>
