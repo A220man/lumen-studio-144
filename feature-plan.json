@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "current_feature": "feat-001-basic-api",
+  "features": [
+    {
+      "id": "feat-001-basic-api",
+      "title": "Basic FastAPI health and info endpoint",
+      "status": "in_progress",
+      "acceptance": [
+        "GET /api/health returns JSON with status and version",
+        "GET /api/info returns product name and description"
+      ],
+      "implementation": ["app/main.py", "app/__init__.py"],
+      "tests": ["tests/test_basic_api.py"]
+    }
+  ]
+}
